@@ -1,0 +1,31 @@
+Resumen de Clusters en user_value_segments:
+  cluster_name value_segment_encoded           
+                                mean  std count
+0         Alto                   0.0  0.0   180
+1         Bajo                   1.0  0.0   778
+2        Medio                   2.0  0.0   385
+3     Muy Alto                   3.0  0.0   313
+
+Regresión Lineal:
+Coeficientes: [-0.10016343141240712]
+Intercepto: 2.807221221002554
+Error Cuadrático Medio: 0.47563523961560683
+
+
+Análisis de churn:
+churn_label
+Active     1113
+Churned     543
+
+Proporción de churn:
+churn_label
+Active     67.210145
+Churned    32.789855
+
+Resumen de Clusters en user_frequency_segments:
+  cluster_name frequency_segment_encoded                
+                                    mean       std count
+0         Alto                  0.000000  0.000000    11
+1         Bajo                  1.000000  0.000000   288
+2     Moderado                  2.000000  0.000000   150
+3     Muy Bajo                  3.000829  0.028784  1207

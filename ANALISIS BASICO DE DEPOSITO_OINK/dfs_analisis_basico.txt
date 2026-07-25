@@ -1,0 +1,175 @@
+Resumen DEPOSITO:
+         Unnamed: 0                               user_id  operation_value                 operation_date                            maplocation_name               user_createddate day_of_week     month
+count   4345.000000                                  4345     4.345000e+03                           4345                                        4345                           4345        4345      4345
+unique          NaN                                  1656              NaN                            NaN                                           3                            NaN           7         4
+top             NaN  47e76d57-09d3-4ea4-8531-9b839d83069e              NaN                            NaN  CC Plaza de las Américas  - Plaza Mariposa                            NaN    Saturday  February
+freq            NaN                                    61              NaN                            NaN                                        1976                            NaN         716      1446
+mean    2172.000000                                   NaN     3.461835e+04  2022-01-14 23:12:37.545684736                                         NaN  2021-08-20 06:45:34.460860160         NaN       NaN
+min        0.000000                                   NaN     5.000000e+01            2021-11-26 06:31:27                                         NaN     2019-08-25 22:56:16.354545         NaN       NaN
+25%     1086.000000                                   NaN     1.650000e+03            2021-12-22 14:29:45                                         NaN  2021-05-14 13:08:49.571248896         NaN       NaN
+50%     2172.000000                                   NaN     5.600000e+03            2022-01-19 16:57:24                                         NaN  2021-11-21 15:55:10.437124096         NaN       NaN
+75%     3258.000000                                   NaN     2.230000e+04            2022-02-06 14:57:13                                         NaN  2022-01-03 14:30:45.720199936         NaN       NaN
+max     4344.000000                                   NaN     2.595000e+06            2022-02-24 15:32:50                                         NaN     2022-02-23 17:48:28.112222         NaN       NaN
+std     1254.437789                                   NaN     1.071427e+05                            NaN                                         NaN                            NaN         NaN       NaN
+
+Resumen por usuario:
+                                     user_id   total_value  average_value value_segment
+count                                   1656  1.656000e+03   1.656000e+03          1656
+unique                                  1656           NaN            NaN             4
+top     001762e3-094d-415c-9304-c7c182e0c16a           NaN            NaN          Bajo
+freq                                       1           NaN            NaN           778
+mean                                     NaN  9.083137e+04   3.568238e+04           NaN
+std                                      NaN  3.076505e+05   8.492636e+04           NaN
+min                                      NaN  5.000000e+01   5.000000e+01           NaN
+25%                                      NaN  2.137500e+03   1.636458e+03           NaN
+50%                                      NaN  1.240000e+04   6.200000e+03           NaN
+75%                                      NaN  6.915000e+04   2.965000e+04           NaN
+max                                      NaN  7.032500e+06   1.361900e+06           NaN
+
+Resumen por ubicación:
+                             maplocation_name  deposit_count   total_value  average_value_per_deposit
+count                                       3       3.000000  3.000000e+00                   3.000000
+unique                                      3            NaN           NaN                        NaN
+top     CC Los Molinos - Zona Montaña Nivel 2            NaN           NaN                        NaN
+freq                                        1            NaN           NaN                        NaN
+mean                                      NaN    1448.333333  5.013892e+07               27533.980756
+std                                       NaN     843.927920  5.597370e+07               25908.948710
+min                                       NaN     475.000000  3.578100e+06                7532.842105
+25%                                       NaN    1184.500000  1.908788e+07               12899.908381
+50%                                       NaN    1894.000000  3.459765e+07               18266.974657
+75%                                       NaN    1935.000000  7.341932e+07               37534.550081
+max                                       NaN    1976.000000  1.122410e+08               56802.125506
+
+Resumen por fecha de creación de usuario:
+                    user_createddate  deposit_count   total_value
+count                           1656    1656.000000  1.656000e+03
+mean   2021-08-18 14:05:50.274844160       2.623792  9.083137e+04
+min       2019-08-25 22:56:16.354545       1.000000  5.000000e+01
+25%    2021-05-30 14:03:25.785920768       1.000000  2.137500e+03
+50%    2021-12-01 20:01:13.713656064       1.000000  1.240000e+04
+75%    2022-01-13 12:35:52.103892480       3.000000  6.915000e+04
+max       2022-02-23 17:48:28.112222      61.000000  7.032500e+06
+std                              NaN       3.735081  3.076505e+05
+
+Resumen de operaciones por usuario:
+                                     user_id  operation_value                 operation_date  operation_count
+count                                   4345     4.345000e+03                           4345           4345.0
+unique                                  1656              NaN                            NaN              NaN
+top     47e76d57-09d3-4ea4-8531-9b839d83069e              NaN                            NaN              NaN
+freq                                      61              NaN                            NaN              NaN
+mean                                     NaN     3.461835e+04  2022-01-14 23:12:37.545684736              1.0
+min                                      NaN     5.000000e+01            2021-11-26 06:31:27              1.0
+25%                                      NaN     1.650000e+03            2021-12-22 14:29:45              1.0
+50%                                      NaN     5.600000e+03            2022-01-19 16:57:24              1.0
+75%                                      NaN     2.230000e+04            2022-02-06 14:57:13              1.0
+max                                      NaN     2.595000e+06            2022-02-24 15:32:50              1.0
+std                                      NaN     1.071427e+05                            NaN              0.0
+
+Frecuencia de transacciones por usuario:
+                                     user_id  transaction_count frequency_segment
+count                                   1656        1656.000000              1655
+unique                                  1656                NaN                 4
+top     001762e3-094d-415c-9304-c7c182e0c16a                NaN          Muy Bajo
+freq                                       1                NaN              1206
+mean                                     NaN           2.623792               NaN
+std                                      NaN           3.735081               NaN
+min                                      NaN           1.000000               NaN
+25%                                      NaN           1.000000               NaN
+50%                                      NaN           1.000000               NaN
+75%                                      NaN           3.000000               NaN
+max                                      NaN          61.000000               NaN
+
+Recencia de transacciones por usuario:
+                                     user_id          last_transaction_date      previous_transaction_date  days_since_last_transaction
+count                                   1656                           1656                            794                  1656.000000
+unique                                  1656                            NaN                            NaN                          NaN
+top     001762e3-094d-415c-9304-c7c182e0c16a                            NaN                            NaN                          NaN
+freq                                       1                            NaN                            NaN                          NaN
+mean                                     NaN  2022-01-20 23:32:29.851449344  2022-01-15 11:05:02.702770688                     5.067633
+min                                      NaN            2021-11-26 06:31:27            2021-11-26 11:16:58                    -1.000000
+25%                                      NaN     2021-12-29 18:22:36.500000  2021-12-22 13:41:32.249999872                    -1.000000
+50%                                      NaN            2022-01-27 15:21:53     2022-01-21 10:55:34.500000                    -1.000000
+75%                                      NaN            2022-02-12 12:11:43  2022-02-06 17:51:36.249999872                     4.000000
+max                                      NaN            2022-02-24 15:32:50            2022-02-24 08:43:47                    83.000000
+std                                      NaN                            NaN                            NaN                    13.034382
+
+Valor total de operaciones por mes:
+            operation_date   total_value  average_value
+count                    4  4.000000e+00       4.000000
+mean   2022-01-14 18:00:00  3.760419e+07   32615.926291
+min    2021-11-30 00:00:00  5.283950e+06   24924.292453
+25%    2021-12-23 06:00:00  3.538614e+07   29789.268134
+50%    2022-01-15 12:00:00  4.566585e+07   33852.301292
+75%    2022-02-07 00:00:00  4.788390e+07   36678.959449
+max    2022-02-28 00:00:00  5.380110e+07   37834.810127
+std                    NaN  2.188637e+07    5813.084257
+
+Tendencias de transacciones por día de la semana:
+       day_of_week  transaction_count   total_value
+count            7           7.000000  7.000000e+00
+unique           7                NaN           NaN
+top         Friday                NaN           NaN
+freq             1                NaN           NaN
+mean           NaN         620.714286  2.148811e+07
+std            NaN          69.760816  4.920792e+06
+min            NaN         503.000000  1.566150e+07
+25%            NaN         585.500000  1.824728e+07
+50%            NaN         630.000000  2.090350e+07
+75%            NaN         662.500000  2.389560e+07
+max            NaN         716.000000  2.956600e+07
+
+Tendencias de transacciones por mes:
+           month  transaction_count   total_value
+count          4           4.000000  4.000000e+00
+unique         4                NaN           NaN
+top     December                NaN           NaN
+freq           1                NaN           NaN
+mean         NaN        1086.250000  3.760419e+07
+std          NaN         588.334585  2.188637e+07
+min          NaN         212.000000  5.283950e+06
+25%          NaN        1001.750000  3.538614e+07
+50%          NaN        1343.500000  4.566585e+07
+75%          NaN        1428.000000  4.788390e+07
+max          NaN        1446.000000  5.380110e+07
+
+Segmentación por valor de usuario:
+                                     user_id value_segment
+count                                   1656          1656
+unique                                  1656             4
+top     001762e3-094d-415c-9304-c7c182e0c16a          Bajo
+freq                                       1           778
+
+Segmentación por frecuencia de usuario:
+                                     user_id frequency_segment
+count                                   1656              1655
+unique                                  1656                 4
+top     001762e3-094d-415c-9304-c7c182e0c16a          Muy Bajo
+freq                                       1              1206
+
+Rendimiento por ubicación:
+                             maplocation_name  average_value_per_deposit
+count                                       3                   3.000000
+unique                                      3                        NaN
+top     CC Los Molinos - Zona Montaña Nivel 2                        NaN
+freq                                        1                        NaN
+mean                                      NaN               27533.980756
+std                                       NaN               25908.948710
+min                                       NaN                7532.842105
+25%                                       NaN               12899.908381
+50%                                       NaN               18266.974657
+75%                                       NaN               37534.550081
+max                                       NaN               56802.125506
+
+Crecimiento de nuevos usuarios:
+                    user_createddate  new_user_count
+count                             31       31.000000
+mean   2020-11-29 16:15:29.032258048      140.161290
+min              2019-08-31 00:00:00        1.000000
+25%              2020-04-15 00:00:00       12.000000
+50%              2020-11-30 00:00:00       61.000000
+75%              2021-07-15 12:00:00      161.500000
+max              2022-02-28 00:00:00      903.000000
+std                              NaN      212.437614
+
+Análisis adicionales:
+ ... 
